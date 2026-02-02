@@ -1,0 +1,71 @@
+.editor {
+  display: flex;
+  flex-direction: row;
+  gap: 1em;
+}
+
+.input {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+
+.input label {
+  padding-left: 0.4em;
+}
+
+.input input {
+  padding: 1em;
+  border-radius: 10px;
+}
+
+button {
+  background: none;
+  border-radius: 10px;
+  padding: 2em;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th {
+  padding-bottom: 1em;
+}
+
+tbody {
+  box-shadow: 0 0 0 2px black;
+  border-radius: 10px;
+}
+
+td {
+  padding: 1.4em; 
+}
+
+td:first-child {
+  padding-left: 1.8em;
+}
+
+button:hover, .action:hover {
+  cursor: pointer;
+}
+
+.main-content-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  height: 100vh;
+}
+
+.main-content-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1em;
+}
+
+.actions {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5em;
+}
